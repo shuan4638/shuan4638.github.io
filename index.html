@@ -1,385 +1,329 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
-<meta name="theme-color" content="#222">
-<meta name="generator" content="Hexo 5.4.0">
-  <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon-next.png">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f766e">
+  <meta name="description" content="Shuan Chen is a Research Scientist in AI4Science at SB Intuitions, building models, benchmarks, and agentic systems for chemistry.">
+  <meta name="author" content="Shuan Chen">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Shuan Chen — AI for Chemistry">
+  <meta property="og:description" content="Research Scientist, AI4Science at SB Intuitions. Building models, benchmarks, and agentic systems for chemistry.">
+  <meta property="og:url" content="https://shuan4638.github.io/">
+  <meta property="og:image" content="https://shuan4638.github.io/images/social-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Shuan Chen — Research Scientist, AI4Science">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Shuan Chen — AI for Chemistry">
+  <meta name="twitter:description" content="Research Scientist, AI4Science at SB Intuitions.">
+  <meta name="twitter:image" content="https://shuan4638.github.io/images/social-card.png">
+  <meta name="twitter:image:alt" content="Shuan Chen — Research Scientist, AI4Science">
+  <title>Shuan Chen — AI for Chemistry</title>
+  <link rel="canonical" href="https://shuan4638.github.io/">
+  <link rel="stylesheet" href="/css/site.css">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
-  <link rel="mask-icon" href="/images/logo.svg" color="#222">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Shuan Chen","alternateName":"陳書安","jobTitle":"Research Scientist, AI4Science","email":"mailto:shuanchen75@gmail.com","url":"https://shuan4638.github.io/","image":"https://shuan4638.github.io/images/social-card.png","address":{"@type":"PostalAddress","addressLocality":"Tokyo","addressCountry":"JP"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"KAIST"},{"@type":"CollegeOrUniversity","name":"Royal Institute of Technology"},{"@type":"CollegeOrUniversity","name":"National Cheng Kung University"}],"sameAs":["https://scholar.google.com/citations?user=ocU1zLgAAAAJ&hl=en","https://github.com/shuan4638","https://www.linkedin.com/in/shuankaistchen/"]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<link rel="stylesheet" href="/css/main.css">
-
-
-<link rel="stylesheet" href="/lib/font-awesome/css/all.min.css">
-
-<script id="hexo-configurations">
-    var NexT = window.NexT || {};
-    var CONFIG = {"hostname":"example.com","root":"/","scheme":"Mist","version":"7.8.0","exturl":false,"sidebar":{"display":"post","padding":18,"offset":12,"onmobile":false},"copycode":{"enable":false,"show_result":false,"style":null},"back2top":{"enable":true,"sidebar":false,"scrollpercent":false},"bookmark":{"enable":false,"color":"#222","save":"auto"},"fancybox":false,"mediumzoom":false,"lazyload":false,"pangu":false,"comments":{"style":"tabs","active":null,"storage":true,"lazyload":false,"nav":null},"algolia":{"hits":{"per_page":10},"labels":{"input_placeholder":"Search for Posts","hits_empty":"We didn't find any results for the search: ${query}","hits_stats":"${hits} results found in ${time} ms"}},"localsearch":{"enable":false,"trigger":"auto","top_n_per_article":1,"unescape":false,"preload":false},"motion":{"enable":true,"async":false,"transition":{"post_block":"fadeIn","post_header":"slideDownIn","post_body":"slideDownIn","coll_header":"slideLeftIn","sidebar":"slideUpIn"}}};
-  </script>
-
-  <meta name="description" content="Develop chemistry with AI for a Better WorldHi! I am Shuan Chen from Taiwan, currently a postdoctorial resercher at Seoul National University, South Korea. I work on developing machine learning mode">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Shuan Chen (陳書安)">
-<meta property="og:url" content="http://example.com/index.html">
-<meta property="og:site_name" content="Shuan Chen">
-<meta property="og:description" content="Develop chemistry with AI for a Better WorldHi! I am Shuan Chen from Taiwan, currently a postdoctorial resercher at Seoul National University, South Korea. I work on developing machine learning mode">
-<meta property="og:locale" content="en_US">
-<meta property="og:image" content="https://hackmd.io/_uploads/HkwSGnp26.jpg">
-<meta property="article:published_time" content="2024-02-29T07:41:49.534Z">
-<meta property="article:modified_time" content="2024-02-29T07:41:49.534Z">
-<meta property="article:author" content="Shuan Chen">
-<meta property="article:tag" content="Taiwan Scientist">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://hackmd.io/_uploads/HkwSGnp26.jpg">
-
-<link rel="canonical" href="http://example.com/">
-
-
-<script id="page-configurations">
-  // https://hexo.io/docs/variables.html
-  CONFIG.page = {
-    sidebar: "",
-    isHome : false,
-    isPost : false,
-    lang   : 'en'
-  };
-</script>
-
-  <title>Shuan Chen (陳書安) | Shuan Chen
-</title>
-  
-
-
-
-
-
-
-  <noscript>
-  <style>
-  .use-motion .brand,
-  .use-motion .menu-item,
-  .sidebar-inner,
-  .use-motion .post-block,
-  .use-motion .pagination,
-  .use-motion .comments,
-  .use-motion .post-header,
-  .use-motion .post-body,
-  .use-motion .collection-header { opacity: initial; }
-
-  .use-motion .site-title,
-  .use-motion .site-subtitle {
-    opacity: initial;
-    top: initial;
-  }
-
-  .use-motion .logo-line-before i { left: initial; }
-  .use-motion .logo-line-after i { right: initial; }
-  </style>
-</noscript>
-
-<!-- hexo injector head_end start -->
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.12.0/dist/katex.min.css">
-
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-math@4.0.0/dist/style.css">
-<!-- hexo injector head_end end --></head>
-
-<body itemscope itemtype="http://schema.org/WebPage">
-  <div class="container use-motion">
-    <div class="headband"></div>
-
-    <header class="header" itemscope itemtype="http://schema.org/WPHeader">
-      <div class="header-inner"><div class="site-brand-container">
-  <div class="site-nav-toggle">
-    <div class="toggle" aria-label="Toggle navigation bar">
-      <span class="toggle-line toggle-line-first"></span>
-      <span class="toggle-line toggle-line-middle"></span>
-      <span class="toggle-line toggle-line-last"></span>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">
+        <strong>Shuan Chen</strong>
+        <span>AI4Science</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <a href="#awards">Awards</a>
+        <a href="/Resume/">Résumé</a>
+      </nav>
     </div>
-  </div>
+  </header>
 
-  <div class="site-meta">
-
-    <a href="/" class="brand" rel="start">
-      <span class="logo-line-before"><i></i></span>
-      <h1 class="site-title">Shuan Chen</h1>
-      <span class="logo-line-after"><i></i></span>
-    </a>
-      <p class="site-subtitle" itemprop="description">PhD Student in KAIST CBE</p>
-  </div>
-
-  <div class="site-nav-right">
-    <div class="toggle popup-trigger">
-    </div>
-  </div>
-</div>
-
-
-
-
-<nav class="site-nav">
-  <ul id="menu" class="main-menu menu">
-        <li class="menu-item menu-item-resume">
-
-    <a href="/Resume/" rel="section"><i class="fa fa-file fa-fw"></i>Resume</a>
-
-  </li>
-        <li class="menu-item menu-item-music">
-
-    <a href="/Music/" rel="section"><i class="fa fa-music fa-fw"></i>Music</a>
-
-  </li>
-        <li class="menu-item menu-item-notebook">
-
-    <a href="/Notebook/" rel="section"><i class="fa fa-school fa-fw"></i>Notebook</a>
-
-  </li>
-  </ul>
-</nav>
-
-
-
-
-</div>
-    </header>
-
-    
-  <div class="back-to-top">
-    <i class="fa fa-arrow-up"></i>
-    <span>0%</span>
-  </div>
-
-
-    <main class="main">
-      <div class="main-inner">
-        <div class="content-wrap">
-          
-  
-  
-
-          <div class="content page posts-expand">
-            
-
-    
-    
-    
-    <div class="post-block" lang="en">
-      <header class="post-header">
-
-<h1 class="post-title" itemprop="name headline">Shuan Chen (陳書安)
-</h1>
-
-<div class="post-meta">
-  
-
-</div>
-
-</header>
-
-      
-      
-      
-      <div class="post-body">
-          <p><img src="https://hackmd.io/_uploads/HkwSGnp26.jpg" title="HomepagePic" width="360px" style="float: left; margin: 0 35px;"> </p>
-<p><em>Develop chemistry with AI for a Better World</em><br>Hi! I am Shuan Chen from Taiwan, currently a postdoctorial resercher at Seoul National University, South Korea. I work on developing machine learning models for organic molecule synthesis and energy materials design with <a href="http://micc.snu.ac.kr/professor/">Prof. Yousung Jung</a>.<br>I am also interested in music, traveling or anything else!<br>Feel free to contact me at:<br><a href="https://scholar.google.com/citations?user=ocU1zLgAAAAJ&amp;hl=zh-TW"><span class="fas fa-graduation-cap" aria-hidden="true"></span> Google Scholar</a><br><a href="https://github.com/shuan4638"><span class="fas fa-github" aria-hidden="true"></span> Github</a><br><a href="https://www.linkedin.com/in/shuankaistchen/"><span class="fas fa-linkedin-square" aria-hidden="true"></span> LinkedIn</a><br><a href="https://www.youtube.com/channel/UCuxA_JEkqkllao4U8cFRxBQ"><span class="fas fa-youtube-play" aria-hidden="true"></span> Youtube</a></p>
-
-      </div>
-      
-      
-      
-    </div>
-    
-
-    
-    
-    
-
-
-          </div>
-          
-
-<script>
-  window.addEventListener('tabs:register', () => {
-    let { activeClass } = CONFIG.comments;
-    if (CONFIG.comments.storage) {
-      activeClass = localStorage.getItem('comments_active') || activeClass;
-    }
-    if (activeClass) {
-      let activeTab = document.querySelector(`a[href="#comment-${activeClass}"]`);
-      if (activeTab) {
-        activeTab.click();
-      }
-    }
-  });
-  if (CONFIG.comments.storage) {
-    window.addEventListener('tabs:click', event => {
-      if (!event.target.matches('.tabs-comment .tab-content .tab-pane')) return;
-      let commentClass = event.target.classList[1];
-      localStorage.setItem('comments_active', commentClass);
-    });
-  }
-</script>
-
+  <main id="main" class="main-content" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">Research Scientist · AI4Science · SB Intuitions</p>
+        <h1 id="hero-title">Shuan Chen<span>陳書安 · AI for Chemistry</span></h1>
+        <p class="hero-copy">
+          I am a chemist and machine-learning researcher building models, benchmarks, and agentic systems
+          that extend what AI can do in chemistry. My work combines reaction reasoning, synthesis planning,
+          large-scale datasets, and domain-specific tools—validated against wet-lab experiments and published literature.
+        </p>
+        <div class="action-row">
+          <a class="button button-primary" href="/Resume/">View résumé</a>
+          <a class="button button-secondary" href="https://scholar.google.com/citations?user=ocU1zLgAAAAJ&amp;hl=en">Google Scholar</a>
+          <a class="button button-secondary" href="mailto:shuanchen75@gmail.com">Contact</a>
         </div>
-          
-  
-  <div class="toggle sidebar-toggle">
-    <span class="toggle-line toggle-line-first"></span>
-    <span class="toggle-line toggle-line-middle"></span>
-    <span class="toggle-line toggle-line-last"></span>
-  </div>
+      </div>
 
-  <aside class="sidebar">
-    <div class="sidebar-inner">
+      <div class="profile-card">
+        <img src="/images/shuan-chen.jpg" width="720" height="1173" alt="Portrait of Shuan Chen" loading="eager" decoding="async">
+      </div>
+    </section>
 
-      <ul class="sidebar-nav motion-element">
-        <li class="sidebar-nav-toc">
-          Table of Contents
+    <section class="metrics" aria-label="Selected accomplishments">
+      <article class="metric">
+        <strong>7</strong>
+        <span>first-author SCI papers</span>
+      </article>
+      <article class="metric">
+        <strong>40%</strong>
+        <span>relative top-1 accuracy gain on USPTO-50K</span>
+      </article>
+      <article class="metric">
+        <strong>4</strong>
+        <span>research systems and datasets built</span>
+      </article>
+      <article class="metric">
+        <strong>Wet-lab</strong>
+        <span>validation of model-generated mechanisms</span>
+      </article>
+    </section>
+
+    <section id="about" class="section" aria-labelledby="about-title">
+      <h2 id="about-title" class="section-title">About</h2>
+      <p class="section-intro">
+        My research sits at the intersection of machine learning, organic chemistry, and scientific reasoning.
+        I care about systems that are not only accurate, but also chemically interpretable, testable, and useful to researchers.
+      </p>
+      <div class="card-grid">
+        <article class="card">
+          <p class="card-meta">Current</p>
+          <h3>Research Scientist, AI4Science</h3>
+          <p>
+            At SB Intuitions, I design chemistry-specific AI systems that combine language models,
+            knowledge graphs, and deterministic scientific tools.
+          </p>
+        </article>
+        <article class="card">
+          <p class="card-meta">Focus</p>
+          <h3>Reaction prediction &amp; synthesis planning</h3>
+          <p>
+            I build models for forward reaction prediction, retrosynthesis, mechanistic pathways,
+            and synthetic accessibility.
+          </p>
+        </article>
+        <article class="card">
+          <p class="card-meta">Impact</p>
+          <h3>Experimentally grounded AI</h3>
+          <p>
+            Model predictions have been tested with wet-lab collaborators and compared against
+            literature precedent, including reactions not seen in the training data.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="research" class="section" aria-labelledby="research-title">
+      <h2 id="research-title" class="section-title">Research &amp; systems</h2>
+      <p class="section-intro">
+        Selected research systems and datasets developed across my work in AI for chemistry.
+      </p>
+      <div class="card-grid">
+        <article class="card">
+          <p class="card-meta">Agentic AI</p>
+          <h3>Chemistry agent framework</h3>
+          <p>
+            A chemistry-specific framework that couples an open-source LLM with a domain-specific knowledge graph
+            and deterministic tools, yielding a 40% relative improvement in top-1 accuracy on USPTO-50K
+            single-step retrosynthesis over an LLM baseline.
+          </p>
+        </article>
+        <article class="card">
+          <p class="card-meta">Mechanism prediction</p>
+          <h3>Reactron</h3>
+          <p>
+            A reaction-mechanism prediction model whose proposed pathways were examined by wet-lab collaborators.
+            It generated chemically sound alternatives and rationalized an experimentally observed product whose origin had been unexplained.
+          </p>
+        </article>
+        <article class="card">
+          <p class="card-meta">Dataset</p>
+          <h3>MechFinder</h3>
+          <p>
+            A large-scale dataset of mechanistic pathways for organic reactions, supporting research on
+            reaction understanding and model evaluation.
+          </p>
+        </article>
+        <article class="card">
+          <p class="card-meta">Data quality</p>
+          <h3>LocalMapper</h3>
+          <p>
+            A human-in-the-loop atom-to-atom mapping system for organic reactions, improving the reliability
+            of reaction datasets used for machine learning.
+          </p>
+        </article>
+        <article class="card">
+          <p class="card-meta">Synthesis</p>
+          <h3>Reaction-aware SAScore</h3>
+          <p>
+            A building-block and reaction-aware method for estimating the synthetic accessibility of molecules.
+          </p>
+        </article>
+        <article class="card">
+          <p class="card-meta">Product</p>
+          <h3>Reactron AI platform</h3>
+          <p>
+            As co-founder and CEO, I led development of a working web demo for AI-based synthesis planning
+            aimed at pharmaceutical research.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <h2 id="experience-title" class="section-title">Experience</h2>
+      <div class="timeline">
+        <article class="timeline-item">
+          <header>
+            <p class="date"><time datetime="2026-07">Jul 2026</time>–present</p>
+            <p class="location">Tokyo, Japan</p>
+          </header>
+          <div>
+            <h3>SB Intuitions</h3>
+            <p class="role">Research Scientist, AI4Science</p>
+            <ul>
+              <li>Designed a custom chemistry-specific agentic framework combining an open-source LLM, domain knowledge graph, and deterministic tools.</li>
+              <li>Achieved a 40% relative improvement in top-1 accuracy on USPTO-50K single-step retrosynthesis over an LLM baseline.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <header>
+            <p class="date"><time datetime="2025-02">Feb 2025</time>–<time datetime="2026-02">Feb 2026</time></p>
+            <p class="location">Seoul, South Korea</p>
+          </header>
+          <div>
+            <h3>Reactron AI</h3>
+            <p class="role">Co-founder &amp; CEO</p>
+            <ul>
+              <li>Co-founded and led an SNU spin-out developing AI-based synthesis planning for pharmaceutical research.</li>
+              <li>Built a working web demo of the synthesis-planning platform.</li>
+              <li>Attracted seed-funding interest of KRW 1 billion.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <header>
+            <p class="date"><time datetime="2023-09">Sep 2023</time>–<time datetime="2026-06">Jun 2026</time></p>
+            <p class="location">Seoul, South Korea</p>
+          </header>
+          <div>
+            <h3>Seoul National University</h3>
+            <p class="role">Postdoctoral Researcher</p>
+            <ul>
+              <li>Developed Reactron, MechFinder, and LocalMapper for reaction-mechanism prediction and reaction-data quality.</li>
+              <li>Validated model predictions with wet-lab collaborators and literature searches.</li>
+              <li>Demonstrated generalization to reactions whose full mechanism sequences were absent from the training set.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="timeline-item">
+          <header>
+            <p class="date"><time datetime="2018-06">Jun 2018</time>–<time datetime="2018-08">Aug 2018</time></p>
+            <p class="location">Taipei, Taiwan</p>
+          </header>
+          <div>
+            <h3>Academia Sinica</h3>
+            <p class="role">Research Intern</p>
+            <ul>
+              <li>Designed a graphene suspension-based electrolyte for lithium–sulfur batteries.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="publications" class="section" aria-labelledby="publications-title">
+      <h2 id="publications-title" class="section-title">Selected publications</h2>
+      <ol class="publication-list">
+        <li class="publication">
+          <strong>Predicting chemical reaction outcomes based on electron movements using machine learning</strong>
+          <span><em>arXiv preprint</em> · 2025</span>
         </li>
-        <li class="sidebar-nav-overview">
-          Overview
+        <li class="publication">
+          <strong>A large-scale reaction dataset of mechanistic pathways of organic reactions</strong>
+          <span><em>Scientific Data</em> · 2024</span>
+        </li>
+        <li class="publication">
+          <strong>Estimating the synthetic accessibility of molecules with building block and reaction-aware SAScore</strong>
+          <span><em>Journal of Cheminformatics</em> · 2024</span>
+        </li>
+        <li class="publication">
+          <strong>Precise atom-to-atom mapping for organic reactions via human-in-the-loop machine learning</strong>
+          <span><em>Nature Communications</em> · 2024</span>
+        </li>
+        <li class="publication">
+          <strong>A generalized-template-based graph neural network for accurate organic reactivity prediction</strong>
+          <span><em>Nature Machine Intelligence</em> · 2022</span>
+        </li>
+        <li class="publication">
+          <strong>Deep retrosynthetic reaction prediction using local reactivity and global attention</strong>
+          <span><em>JACS Au</em> · 2021</span>
+        </li>
+      </ol>
+    </section>
+
+    <section id="awards" class="section" aria-labelledby="awards-title">
+      <h2 id="awards-title" class="section-title">Selected awards</h2>
+      <ul class="award-list">
+        <li class="award">
+          <strong>Excellence Award</strong>
+          <span>11th LAB Start-up Festival, Ministry of Science and ICT, South Korea · 2025</span>
+        </li>
+        <li class="award">
+          <strong>Grand Prize</strong>
+          <span>RISE UP Tech Startup Academy Camp, Seoul National University · 2025</span>
+        </li>
+        <li class="award">
+          <strong>Ascending SNU Future Leader Fellowship</strong>
+          <span>Seoul National University · 2025</span>
+        </li>
+        <li class="award">
+          <strong>Oral Presentation Award</strong>
+          <span>ACS Fall · 2023</span>
+        </li>
+        <li class="award">
+          <strong>Microsoft Research Asia Fellowship Finalist</strong>
+          <span>Microsoft Research Asia · 2022</span>
         </li>
       </ul>
+    </section>
 
-      <!--noindex-->
-      <div class="post-toc-wrap sidebar-panel">
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div>
+          <h2 id="contact-title">Let’s connect</h2>
+          <p>
+            I’m interested in AI for science, agentic systems, chemical reasoning, and practical tools for researchers.
+          </p>
+        </div>
+        <div class="contact-links">
+          <a class="button button-secondary" href="mailto:shuanchen75@gmail.com">Email</a>
+          <a class="button button-secondary" href="https://scholar.google.com/citations?user=ocU1zLgAAAAJ&amp;hl=en">Scholar</a>
+          <a class="button button-secondary" href="https://github.com/shuan4638">GitHub</a>
+          <a class="button button-secondary" href="https://www.linkedin.com/in/shuankaistchen/">LinkedIn</a>
+        </div>
       </div>
-      <!--/noindex-->
+    </section>
+  </main>
 
-      <div class="site-overview-wrap sidebar-panel">
-        <div class="site-author motion-element" itemprop="author" itemscope itemtype="http://schema.org/Person">
-  <p class="site-author-name" itemprop="name">Shuan Chen</p>
-  <div class="site-description" itemprop="description"></div>
-</div>
-<div class="site-state-wrap motion-element">
-  <nav class="site-state">
-      <div class="site-state-item site-state-posts">
-          <a href="/archives">
-          <span class="site-state-item-count">18</span>
-          <span class="site-state-item-name">posts</span>
-        </a>
-      </div>
-      <div class="site-state-item site-state-tags">
-        <span class="site-state-item-count">6</span>
-        <span class="site-state-item-name">tags</span>
-      </div>
-  </nav>
-</div>
-  <div class="links-of-author motion-element">
-      <span class="links-of-author-item">
-        <a href="https://github.com/shuan4638" title="GitHub → https:&#x2F;&#x2F;github.com&#x2F;shuan4638" rel="noopener" target="_blank"><i class="fab fa-github fa-fw"></i>GitHub</a>
-      </span>
-      <span class="links-of-author-item">
-        <a href="https://www.youtube.com/channel/UCuxA_JEkqkllao4U8cFRxBQ" title="YouTube → https:&#x2F;&#x2F;www.youtube.com&#x2F;channel&#x2F;UCuxA_JEkqkllao4U8cFRxBQ" rel="noopener" target="_blank"><i class="fab fa-youtube fa-fw"></i>YouTube</a>
-      </span>
-      <span class="links-of-author-item">
-        <a href="https://instagram.com/shuan.75" title="Instagram → https:&#x2F;&#x2F;instagram.com&#x2F;shuan.75" rel="noopener" target="_blank"><i class="fab fa-instagram fa-fw"></i>Instagram</a>
-      </span>
-  </div>
-
-
-
-      </div>
-
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>© 2026 Shuan Chen</span>
+      <span>Research Scientist, AI4Science · Tokyo, Japan</span>
     </div>
-  </aside>
-  <div id="sidebar-dimmer"></div>
-
-
-      </div>
-    </main>
-
-    <footer class="footer">
-      <div class="footer-inner">
-        
-
-        
-
-<div class="copyright">
-  
-  &copy; 
-  <span itemprop="copyrightYear">2025</span>
-  <span class="with-love">
-    <i class="fa fa-heart"></i>
-  </span>
-  <span class="author" itemprop="copyrightHolder">Shuan Chen</span>
-</div>
-
-        
-<div class="busuanzi-count">
-  <script async src="https://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script>
-    <span class="post-meta-item" id="busuanzi_container_site_uv" style="display: none;">
-      <span class="post-meta-item-icon">
-        <i class="fa fa-user"></i>
-      </span>
-      <span class="site-uv" title="Total Visitors">
-        <span id="busuanzi_value_site_uv"></span>
-      </span>
-    </span>
-    <span class="post-meta-divider">|</span>
-    <span class="post-meta-item" id="busuanzi_container_site_pv" style="display: none;">
-      <span class="post-meta-item-icon">
-        <i class="fa fa-eye"></i>
-      </span>
-      <span class="site-pv" title="Total Views">
-        <span id="busuanzi_value_site_pv"></span>
-      </span>
-    </span>
-</div>
-
-
-
-
-
-
-
-
-      </div>
-    </footer>
-  </div>
-
-  
-  <script src="/lib/anime.min.js"></script>
-  <script src="/lib/velocity/velocity.min.js"></script>
-  <script src="/lib/velocity/velocity.ui.min.js"></script>
-
-<script src="/js/utils.js"></script>
-
-<script src="/js/motion.js"></script>
-
-
-<script src="/js/schemes/muse.js"></script>
-
-
-<script src="/js/next-boot.js"></script>
-
-
-
-
-  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-  
-
-  
-
-  
-
-
+  </footer>
 </body>
 </html>
