@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0f766e">
-  <meta name="description" content="Shuan Chen is a Research Scientist in AI4Science at SB Intuitions, building models, benchmarks, and agentic systems for chemistry.">
+  <meta name="theme-color" content="#071b20">
+  <meta name="description" content="Shuan Chen builds AI systems for chemistry: reaction prediction, retrosynthesis, mechanistic datasets, and chemistry agents. Research Scientist, AI4Science.">
   <meta name="author" content="Shuan Chen">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Shuan Chen — AI for Chemistry">
-  <meta property="og:description" content="Research Scientist, AI4Science at SB Intuitions. Building models, benchmarks, and agentic systems for chemistry.">
+  <meta property="og:description" content="Research Scientist, AI4Science. Building models, benchmarks, and agentic systems for chemistry.">
   <meta property="og:url" content="https://shuan4638.github.io/">
   <meta property="og:image" content="https://shuan4638.github.io/images/social-card.png">
   <meta property="og:image:width" content="1200">
@@ -17,12 +17,12 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Shuan Chen — AI for Chemistry">
-  <meta name="twitter:description" content="Research Scientist, AI4Science at SB Intuitions.">
+  <meta name="twitter:description" content="Research Scientist, AI4Science.">
   <meta name="twitter:image" content="https://shuan4638.github.io/images/social-card.png">
   <meta name="twitter:image:alt" content="Shuan Chen — Research Scientist, AI4Science">
   <title>Shuan Chen — AI for Chemistry</title>
   <link rel="canonical" href="https://shuan4638.github.io/">
-  <link rel="stylesheet" href="/css/site.css">
+  <link rel="stylesheet" href="/css/portfolio.css">
   <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32-next.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16-next.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Shuan Chen","alternateName":"陳書安","jobTitle":"Research Scientist, AI4Science","email":"mailto:shuanchen75@gmail.com","url":"https://shuan4638.github.io/","image":"https://shuan4638.github.io/images/social-card.png","address":{"@type":"PostalAddress","addressLocality":"Tokyo","addressCountry":"JP"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"KAIST"},{"@type":"CollegeOrUniversity","name":"Royal Institute of Technology"},{"@type":"CollegeOrUniversity","name":"National Cheng Kung University"}],"sameAs":["https://scholar.google.com/citations?user=ocU1zLgAAAAJ&hl=en","https://github.com/shuan4638","https://www.linkedin.com/in/shuankaistchen/"]}</script>
@@ -33,15 +33,17 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="/">
-        <strong>Shuan Chen</strong>
-        <span>AI4Science</span>
+        <span class="brand-mark" aria-hidden="true">SC</span>
+        <span class="brand-text">
+          <strong>Shuan Chen</strong>
+          <small>AI4Science</small>
+        </span>
       </a>
       <nav class="site-nav" aria-label="Primary">
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#impact">Impact</a>
         <a href="#publications">Publications</a>
-        <a href="#awards">Awards</a>
+        <a href="#experience">Experience</a>
         <a href="/Resume/">Résumé</a>
       </nav>
     </div>
@@ -49,271 +51,334 @@
 
   <main id="main" class="main-content" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
-      <div>
-        <p class="eyebrow">Research Scientist · AI4Science · SB Intuitions</p>
-        <h1 id="hero-title">Shuan Chen<span>陳書安 · AI for Chemistry</span></h1>
-        <p class="hero-copy">
-          I am a chemist and machine-learning researcher building models, benchmarks, and agentic systems
-          that extend what AI can do in chemistry. My work combines reaction reasoning, synthesis planning,
-          large-scale datasets, and domain-specific tools—validated against wet-lab experiments and published literature.
+      <div class="hero-copy">
+        <p class="status-chip"><span aria-hidden="true"></span>Research Scientist · AI4Science · SB Intuitions</p>
+        <h1 id="hero-title">Shuan Chen</h1>
+        <p class="hero-tagline">I build AI systems that make chemistry testable.</p>
+        <p class="hero-description">
+          I design models, benchmarks, and agentic tools that connect chemical intuition with machine reasoning.
+          My work spans reaction prediction, retrosynthesis planning, mechanistic datasets, and tools built for real research use.
         </p>
-        <div class="action-row">
-          <a class="button button-primary" href="/Resume/">View résumé</a>
-          <a class="button button-secondary" href="https://scholar.google.com/citations?user=ocU1zLgAAAAJ&amp;hl=en">Google Scholar</a>
-          <a class="button button-secondary" href="mailto:shuanchen75@gmail.com">Contact</a>
+        <div class="hero-actions">
+          <a class="button primary" href="#work">Explore work</a>
+          <a class="button secondary" href="/Resume/">Résumé</a>
+          <a class="button secondary" href="mailto:shuanchen75@gmail.com">Contact</a>
+        </div>
+        <dl class="hero-stats">
+          <div>
+            <dt>First-author SCI papers</dt>
+            <dd>7</dd>
+          </div>
+          <div>
+            <dt>Relative top-1 gain</dt>
+            <dd>40%</dd>
+          </div>
+          <div>
+            <dt>Research systems</dt>
+            <dd>4</dd>
+          </div>
+          <div>
+            <dt>Wet-lab validation</dt>
+            <dd>Yes</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="visual-card">
+          <svg viewBox="0 0 420 420" role="presentation">
+            <defs>
+              <linearGradient id="line-gradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#67e8d6"/>
+                <stop offset="100%" stop-color="#93c5fd"/>
+              </linearGradient>
+              <radialGradient id="node-gradient" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ecfeff"/>
+                <stop offset="100%" stop-color="#67e8d6"/>
+              </radialGradient>
+            </defs>
+            <g class="molecule-lines" stroke="url(#line-gradient)" stroke-width="4" stroke-linecap="round">
+              <path d="M90 128 L150 90 L222 114 L268 74"/>
+              <path d="M128 220 L74 274 L132 336 L226 330"/>
+              <path d="M238 236 L324 238 L362 300"/>
+              <path d="M150 90 L128 220"/>
+              <path d="M222 114 L238 236"/>
+              <path d="M268 74 L324 238"/>
+              <path d="M74 274 L18 206"/>
+              <path d="M226 330 L274 392"/>
+            </g>
+            <g class="molecule-nodes" fill="url(#node-gradient)">
+              <circle cx="90" cy="128" r="16"/>
+              <circle cx="150" cy="90" r="13"/>
+              <circle cx="222" cy="114" r="20"/>
+              <circle cx="268" cy="74" r="12"/>
+              <circle cx="128" cy="220" r="18"/>
+              <circle cx="74" cy="274" r="14"/>
+              <circle cx="132" cy="336" r="20"/>
+              <circle cx="226" cy="330" r="16"/>
+              <circle cx="238" cy="236" r="24"/>
+              <circle cx="324" cy="238" r="18"/>
+              <circle cx="362" cy="300" r="13"/>
+              <circle cx="18" cy="206" r="12"/>
+              <circle cx="274" cy="392" r="11"/>
+            </g>
+          </svg>
+          <div class="floating-card one">
+            <strong>40%</strong>
+            <span>relative top-1 gain</span>
+          </div>
+          <div class="floating-card two">
+            <strong>Wet-lab</strong>
+            <span>validated mechanisms</span>
+          </div>
         </div>
       </div>
+    </section>
 
-      <div class="profile-card">
-        <img src="/images/shuan-chen.jpg" width="720" height="1173" alt="Portrait of Shuan Chen" loading="eager" decoding="async">
+    <section id="work" class="section" aria-labelledby="work-title">
+      <div class="section-heading">
+        <p class="section-label">Selected work</p>
+        <h2 id="work-title">Systems, datasets, and benchmarks</h2>
+        <p class="section-intro">
+          A compact map of the work I care about most: AI systems that are chemically grounded, easy to evaluate, and useful in real research workflows.
+        </p>
       </div>
-    </section>
 
-    <section class="metrics" aria-label="Selected accomplishments">
-      <article class="metric">
-        <strong>7</strong>
-        <span>first-author SCI papers</span>
-      </article>
-      <article class="metric">
-        <strong>40%</strong>
-        <span>relative top-1 accuracy gain on USPTO-50K</span>
-      </article>
-      <article class="metric">
-        <strong>4</strong>
-        <span>research systems and datasets built</span>
-      </article>
-      <article class="metric">
-        <strong>Wet-lab</strong>
-        <span>validation of model-generated mechanisms</span>
-      </article>
-    </section>
-
-    <section id="about" class="section" aria-labelledby="about-title">
-      <h2 id="about-title" class="section-title">About</h2>
-      <p class="section-intro">
-        My research sits at the intersection of machine learning, organic chemistry, and scientific reasoning.
-        I care about systems that are not only accurate, but also chemically interpretable, testable, and useful to researchers.
-      </p>
-      <div class="card-grid">
-        <article class="card">
-          <p class="card-meta">Current</p>
-          <h3>Research Scientist, AI4Science</h3>
-          <p>
-            At SB Intuitions, I design chemistry-specific AI systems that combine language models,
-            knowledge graphs, and deterministic scientific tools.
-          </p>
-        </article>
-        <article class="card">
-          <p class="card-meta">Focus</p>
-          <h3>Reaction prediction &amp; synthesis planning</h3>
-          <p>
-            I build models for forward reaction prediction, retrosynthesis, mechanistic pathways,
-            and synthetic accessibility.
-          </p>
-        </article>
-        <article class="card">
-          <p class="card-meta">Impact</p>
-          <h3>Experimentally grounded AI</h3>
-          <p>
-            Model predictions have been tested with wet-lab collaborators and compared against
-            literature precedent, including reactions not seen in the training data.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section id="research" class="section" aria-labelledby="research-title">
-      <h2 id="research-title" class="section-title">Research &amp; systems</h2>
-      <p class="section-intro">
-        Selected research systems and datasets developed across my work in AI for chemistry.
-      </p>
-      <div class="card-grid">
-        <article class="card">
-          <p class="card-meta">Agentic AI</p>
-          <h3>Chemistry agent framework</h3>
-          <p>
-            A chemistry-specific framework that couples an open-source LLM with a domain-specific knowledge graph
-            and deterministic tools, yielding a 40% relative improvement in top-1 accuracy on USPTO-50K
-            single-step retrosynthesis over an LLM baseline.
-          </p>
-        </article>
-        <article class="card">
-          <p class="card-meta">Mechanism prediction</p>
-          <h3>Reactron</h3>
-          <p>
-            A reaction-mechanism prediction model whose proposed pathways were examined by wet-lab collaborators.
-            It generated chemically sound alternatives and rationalized an experimentally observed product whose origin had been unexplained.
-          </p>
-        </article>
-        <article class="card">
-          <p class="card-meta">Dataset</p>
-          <h3>MechFinder</h3>
-          <p>
-            A large-scale dataset of mechanistic pathways for organic reactions, supporting research on
-            reaction understanding and model evaluation.
-          </p>
-        </article>
-        <article class="card">
-          <p class="card-meta">Data quality</p>
-          <h3>LocalMapper</h3>
-          <p>
-            A human-in-the-loop atom-to-atom mapping system for organic reactions, improving the reliability
-            of reaction datasets used for machine learning.
-          </p>
-        </article>
-        <article class="card">
-          <p class="card-meta">Synthesis</p>
-          <h3>Reaction-aware SAScore</h3>
-          <p>
-            A building-block and reaction-aware method for estimating the synthetic accessibility of molecules.
-          </p>
-        </article>
-        <article class="card">
-          <p class="card-meta">Product</p>
-          <h3>Reactron AI platform</h3>
-          <p>
-            As co-founder and CEO, I led development of a working web demo for AI-based synthesis planning
-            aimed at pharmaceutical research.
-          </p>
-        </article>
-      </div>
-    </section>
-
-    <section id="experience" class="section" aria-labelledby="experience-title">
-      <h2 id="experience-title" class="section-title">Experience</h2>
-      <div class="timeline">
-        <article class="timeline-item">
-          <header>
-            <p class="date"><time datetime="2026-07">Jul 2026</time>–present</p>
-            <p class="location">Tokyo, Japan</p>
-          </header>
-          <div>
-            <h3>SB Intuitions</h3>
-            <p class="role">Research Scientist, AI4Science</p>
-            <ul>
-              <li>Designed a custom chemistry-specific agentic framework combining an open-source LLM, domain knowledge graph, and deterministic tools.</li>
-              <li>Achieved a 40% relative improvement in top-1 accuracy on USPTO-50K single-step retrosynthesis over an LLM baseline.</li>
+      <div class="work-grid">
+        <article class="work-card feature">
+          <div class="work-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M7 22V10l9-5 9 5v12l-9 5-9-5Z" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M7 10l9 5 9-5M16 15v12" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <div class="work-body">
+            <p class="work-kicker">Agent framework</p>
+            <h3>Chemistry agent framework</h3>
+            <p>
+              An open-source LLM coupled with a domain-specific knowledge graph and deterministic chemistry tools.
+              The framework improves single-step retrosynthesis on USPTO-50K and is designed to be auditable rather than opaque.
+            </p>
+            <ul class="tag-row">
+              <li>LLM</li>
+              <li>Knowledge graph</li>
+              <li>Deterministic tools</li>
             </ul>
+          </div>
+          <div class="work-metric">
+            <strong>40%</strong>
+            <span>relative top-1 improvement</span>
           </div>
         </article>
 
-        <article class="timeline-item">
-          <header>
-            <p class="date"><time datetime="2025-02">Feb 2025</time>–<time datetime="2026-02">Feb 2026</time></p>
-            <p class="location">Seoul, South Korea</p>
-          </header>
-          <div>
+        <article class="work-card">
+          <div class="work-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="9" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M16 4v4M16 24v4M4 16h4M24 16h4" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <div class="work-body">
+            <p class="work-kicker">Mechanism prediction</p>
+            <h3>Reactron</h3>
+            <p>Predicts mechanistic pathways and has been tested with wet-lab collaborators.</p>
+            <ul class="tag-row"><li>Reaction reasoning</li><li>Validation</li></ul>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M8 25V7h16M8 16h12" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <div class="work-body">
+            <p class="work-kicker">Dataset</p>
+            <h3>MechFinder</h3>
+            <p>A large-scale mechanistic pathway dataset for organic reactions.</p>
+            <ul class="tag-row"><li>Benchmark</li><li>Data quality</li></ul>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M10 7v10a6 6 0 0 0 12 0V7" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M6 25h20" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <div class="work-body">
+            <p class="work-kicker">Data curation</p>
+            <h3>LocalMapper</h3>
+            <p>Human-in-the-loop atom-to-atom mapping for organic reaction data.</p>
+            <ul class="tag-row"><li>Annotation</li><li>Mapping</li></ul>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M6 24V10l10 7 10-7v14" fill="none" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <div class="work-body">
+            <p class="work-kicker">Synthesis scoring</p>
+            <h3>SAScore</h3>
+            <p>Building-block and reaction-aware synthetic accessibility scoring.</p>
+            <ul class="tag-row"><li>Planning</li><li>Scoring</li></ul>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <div class="work-icon" aria-hidden="true">
+            <svg viewBox="0 0 32 32"><path d="M8 8l16 16M8 24 24 8" stroke="currentColor" stroke-width="2.5"/></svg>
+          </div>
+          <div class="work-body">
+            <p class="work-kicker">Synthesis planning</p>
             <h3>Reactron AI</h3>
-            <p class="role">Co-founder &amp; CEO</p>
-            <ul>
-              <li>Co-founded and led an SNU spin-out developing AI-based synthesis planning for pharmaceutical research.</li>
-              <li>Built a working web demo of the synthesis-planning platform.</li>
-              <li>Attracted seed-funding interest of KRW 1 billion.</li>
-            </ul>
+            <p>A synthesis-planning platform for pharmaceutical research.</p>
+            <ul class="tag-row"><li>Product</li><li>Startup</li></ul>
           </div>
         </article>
+      </div>
+    </section>
 
-        <article class="timeline-item">
-          <header>
-            <p class="date"><time datetime="2023-09">Sep 2023</time>–<time datetime="2026-06">Jun 2026</time></p>
-            <p class="location">Seoul, South Korea</p>
-          </header>
-          <div>
-            <h3>Seoul National University</h3>
-            <p class="role">Postdoctoral Researcher</p>
-            <ul>
-              <li>Developed Reactron, MechFinder, and LocalMapper for reaction-mechanism prediction and reaction-data quality.</li>
-              <li>Validated model predictions with wet-lab collaborators and literature searches.</li>
-              <li>Demonstrated generalization to reactions whose full mechanism sequences were absent from the training set.</li>
-            </ul>
-          </div>
+    <section id="impact" class="section impact-section" aria-labelledby="impact-title">
+      <div class="section-heading">
+        <p class="section-label">Impact</p>
+        <h2 id="impact-title">What the work changes</h2>
+      </div>
+      <div class="impact-grid">
+        <article class="impact-card">
+          <span class="impact-number">7</span>
+          <h3>First-author SCI papers</h3>
+          <p>Research spanning reaction prediction, retrosynthesis, and chemical data quality.</p>
         </article>
-
-        <article class="timeline-item">
-          <header>
-            <p class="date"><time datetime="2018-06">Jun 2018</time>–<time datetime="2018-08">Aug 2018</time></p>
-            <p class="location">Taipei, Taiwan</p>
-          </header>
-          <div>
-            <h3>Academia Sinica</h3>
-            <p class="role">Research Intern</p>
-            <ul>
-              <li>Designed a graphene suspension-based electrolyte for lithium–sulfur batteries.</li>
-            </ul>
-          </div>
+        <article class="impact-card">
+          <span class="impact-number">40%</span>
+          <h3>Relative accuracy gain</h3>
+          <p>Top-1 improvement on USPTO-50K single-step retrosynthesis.</p>
+        </article>
+        <article class="impact-card">
+          <span class="impact-number">4</span>
+          <h3>Systems &amp; datasets</h3>
+          <p>Built for evaluation, reproducibility, and real research workflows.</p>
+        </article>
+        <article class="impact-card">
+          <span class="impact-number">Wet-lab</span>
+          <h3>Experimentally tested</h3>
+          <p>Model-generated mechanisms examined by experimental collaborators.</p>
         </article>
       </div>
     </section>
 
     <section id="publications" class="section" aria-labelledby="publications-title">
-      <h2 id="publications-title" class="section-title">Selected publications</h2>
-      <ol class="publication-list">
-        <li class="publication">
-          <strong>Predicting chemical reaction outcomes based on electron movements using machine learning</strong>
-          <span><em>arXiv preprint</em> · 2025</span>
-        </li>
-        <li class="publication">
-          <strong>A large-scale reaction dataset of mechanistic pathways of organic reactions</strong>
-          <span><em>Scientific Data</em> · 2024</span>
-        </li>
-        <li class="publication">
-          <strong>Estimating the synthetic accessibility of molecules with building block and reaction-aware SAScore</strong>
-          <span><em>Journal of Cheminformatics</em> · 2024</span>
-        </li>
-        <li class="publication">
-          <strong>Precise atom-to-atom mapping for organic reactions via human-in-the-loop machine learning</strong>
-          <span><em>Nature Communications</em> · 2024</span>
-        </li>
-        <li class="publication">
-          <strong>A generalized-template-based graph neural network for accurate organic reactivity prediction</strong>
-          <span><em>Nature Machine Intelligence</em> · 2022</span>
-        </li>
-        <li class="publication">
-          <strong>Deep retrosynthetic reaction prediction using local reactivity and global attention</strong>
-          <span><em>JACS Au</em> · 2021</span>
-        </li>
-      </ol>
+      <div class="section-heading">
+        <p class="section-label">Selected publications</p>
+        <h2 id="publications-title">Research output</h2>
+        <p class="section-intro">A short, filterable view of the papers that best describe my research direction.</p>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="Filter publications">
+        <button class="filter-chip is-active" type="button" data-filter="all">All</button>
+        <button class="filter-chip" type="button" data-filter="journal">Journals</button>
+        <button class="filter-chip" type="button" data-filter="preprint">Preprint</button>
+        <button class="filter-chip" type="button" data-filter="dataset">Dataset</button>
+      </div>
+
+      <div class="publication-grid" id="publication-list">
+        <article class="publication-card" data-category="preprint">
+          <div class="publication-meta">
+            <span>arXiv</span>
+            <span>2025</span>
+          </div>
+          <h3>Predicting chemical reaction outcomes based on electron movements using machine learning</h3>
+          <p>Machine learning models for reaction prediction grounded in electron movement.</p>
+        </article>
+        <article class="publication-card" data-category="journal dataset">
+          <div class="publication-meta">
+            <span>Scientific Data</span>
+            <span>2024</span>
+          </div>
+          <h3>A large-scale reaction dataset of mechanistic pathways of organic reactions</h3>
+          <p>A benchmark-scale resource for reaction-mechanism research.</p>
+        </article>
+        <article class="publication-card" data-category="journal">
+          <div class="publication-meta">
+            <span>Journal of Cheminformatics</span>
+            <span>2024</span>
+          </div>
+          <h3>Estimating the synthetic accessibility of molecules with building block and reaction-aware SAScore</h3>
+          <p>Building-block and reaction-aware synthetic accessibility scoring.</p>
+        </article>
+        <article class="publication-card" data-category="journal dataset">
+          <div class="publication-meta">
+            <span>Nature Communications</span>
+            <span>2024</span>
+          </div>
+          <h3>Precise atom-to-atom mapping for organic reactions via human-in-the-loop machine learning</h3>
+          <p>Improving reaction-data quality through human-machine collaboration.</p>
+        </article>
+        <article class="publication-card" data-category="journal">
+          <div class="publication-meta">
+            <span>Nature Machine Intelligence</span>
+            <span>2022</span>
+          </div>
+          <h3>A generalized-template-based graph neural network for accurate organic reactivity prediction</h3>
+          <p>Generalizable reactivity prediction with graph neural networks.</p>
+        </article>
+        <article class="publication-card" data-category="journal">
+          <div class="publication-meta">
+            <span>JACS Au</span>
+            <span>2021</span>
+          </div>
+          <h3>Deep retrosynthetic reaction prediction using local reactivity and global attention</h3>
+          <p>Retrosynthesis prediction combining local reactivity and global attention.</p>
+        </article>
+      </div>
+      <p class="filter-status" id="publication-status" aria-live="polite">Showing 6 publications</p>
     </section>
 
-    <section id="awards" class="section" aria-labelledby="awards-title">
-      <h2 id="awards-title" class="section-title">Selected awards</h2>
-      <ul class="award-list">
-        <li class="award">
-          <strong>Excellence Award</strong>
-          <span>11th LAB Start-up Festival, Ministry of Science and ICT, South Korea · 2025</span>
-        </li>
-        <li class="award">
-          <strong>Grand Prize</strong>
-          <span>RISE UP Tech Startup Academy Camp, Seoul National University · 2025</span>
-        </li>
-        <li class="award">
-          <strong>Ascending SNU Future Leader Fellowship</strong>
-          <span>Seoul National University · 2025</span>
-        </li>
-        <li class="award">
-          <strong>Oral Presentation Award</strong>
-          <span>ACS Fall · 2023</span>
-        </li>
-        <li class="award">
-          <strong>Microsoft Research Asia Fellowship Finalist</strong>
-          <span>Microsoft Research Asia · 2022</span>
-        </li>
-      </ul>
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <p class="section-label">Experience</p>
+        <h2 id="experience-title">Where I’ve worked</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-item">
+          <p class="timeline-date"><time datetime="2026-07">Jul 2026</time>–present</p>
+          <div>
+            <h3>Research Scientist, AI4Science</h3>
+            <p class="timeline-org">SB Intuitions · Tokyo</p>
+            <p>Building chemistry agents that combine LLMs, knowledge graphs, and deterministic tools.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <p class="timeline-date"><time datetime="2025-02">Feb 2025</time>–<time datetime="2026-02">Feb 2026</time></p>
+          <div>
+            <h3>Co-founder &amp; CEO</h3>
+            <p class="timeline-org">Reactron AI · Seoul</p>
+            <p>Led an SNU spin-out building AI synthesis planning for pharmaceutical research.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <p class="timeline-date"><time datetime="2023-09">Sep 2023</time>–<time datetime="2026-06">Jun 2026</time></p>
+          <div>
+            <h3>Postdoctoral Researcher</h3>
+            <p class="timeline-org">Seoul National University · Seoul</p>
+            <p>Developed Reactron, MechFinder, and LocalMapper for reaction prediction and data quality.</p>
+          </div>
+        </article>
+        <article class="timeline-item">
+          <p class="timeline-date"><time datetime="2018-06">Jun 2018</time>–<time datetime="2018-08">Aug 2018</time></p>
+          <div>
+            <h3>Research Intern</h3>
+            <p class="timeline-org">Academia Sinica · Taipei</p>
+            <p>Designed a graphene suspension-based electrolyte for lithium–sulfur batteries.</p>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <section id="contact" class="section" aria-labelledby="contact-title">
+    <section id="contact" class="section contact-section" aria-labelledby="contact-title">
       <div class="contact-panel">
         <div>
-          <h2 id="contact-title">Let’s connect</h2>
-          <p>
-            I’m interested in AI for science, agentic systems, chemical reasoning, and practical tools for researchers.
-          </p>
+          <h2 id="contact-title">Let’s build something useful</h2>
+          <p>I’m interested in AI for science, agentic systems, chemical reasoning, and tools that make research faster.</p>
         </div>
         <div class="contact-links">
-          <a class="button button-secondary" href="mailto:shuanchen75@gmail.com">Email</a>
-          <a class="button button-secondary" href="https://scholar.google.com/citations?user=ocU1zLgAAAAJ&amp;hl=en">Scholar</a>
-          <a class="button button-secondary" href="https://github.com/shuan4638">GitHub</a>
-          <a class="button button-secondary" href="https://www.linkedin.com/in/shuankaistchen/">LinkedIn</a>
+          <a class="button secondary" href="mailto:shuanchen75@gmail.com">Email</a>
+          <a class="button secondary" href="https://scholar.google.com/citations?user=ocU1zLgAAAAJ&amp;hl=en">Scholar</a>
+          <a class="button secondary" href="https://github.com/shuan4638">GitHub</a>
+          <a class="button secondary" href="https://www.linkedin.com/in/shuankaistchen/">LinkedIn</a>
         </div>
       </div>
     </section>
@@ -322,8 +387,10 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <span>© 2026 Shuan Chen</span>
-      <span>Research Scientist, AI4Science · Tokyo, Japan</span>
+      <span>Research Scientist · AI4Science · Tokyo</span>
     </div>
   </footer>
+
+  <script src="/js/portfolio.js" defer></script>
 </body>
 </html>
